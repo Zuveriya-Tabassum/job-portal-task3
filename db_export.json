@@ -1,0 +1,32 @@
+{
+  "users": [
+    {
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "role": "Admin"
+    },
+    {
+      "name": "Employer User",
+      "email": "employer@example.com",
+      "role": "Employer"
+    },
+    {
+      "name": "Applicant User",
+      "email": "applicant@example.com",
+      "role": "Applicant"
+    }
+  ],
+  "jobs": [
+    {
+      "title": "Frontend Developer",
+      "company": "Flipkart Test",
+      "location": "Bangalore",
+      "description": "Build UIs",
+      "skills": [
+        "react",
+        "javascript"
+      ],
+      "salary": "30k-50k"
+    }
+  ]
+}

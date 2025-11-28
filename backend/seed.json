@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Frontend Developer",
+    "company": "Flipkart",
+    "location": "Bangalore",
+    "salary": "8-12 LPA",
+    "description": "React Developer with strong UI/UX skills.",
+    "requirements": "React, JavaScript, HTML, CSS, Redux"
+  },
+  {
+    "title": "Full Stack Developer",
+    "company": "Amazon",
+    "location": "Hyderabad",
+    "salary": "10-15 LPA",
+    "description": "Work on both frontend and backend services.",
+    "requirements": "Node.js, Express, MongoDB, React"
+  },
+  {
+    "title": "Backend Developer",
+    "company": "Google",
+    "location": "Bangalore",
+    "salary": "12-20 LPA",
+    "description": "API development, system architecture and optimizations.",
+    "requirements": "Node.js, MongoDB, Microservices"
+  }
+]

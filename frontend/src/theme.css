@@ -1,0 +1,62 @@
+:root {
+  --primary-light: #4CB3C1;
+  --secondary-teal: #2C7C8B;
+  --deep-blue: #0F4A51;
+  --dark-gray: #2F2F2F;
+  --soft-gray: #A5A4A4;
+  --text-light: #ffffff;
+  --text-dark: #2F2F2F;
+  --bg-light: #f6f6f6;
+  --bg-card: #ffffff;
+  --shadow-soft: 0 10px 25px rgba(15, 74, 81, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont,
+    "Helvetica Neue", sans-serif;
+  background: var(--bg-light);
+  color: var(--text-dark);
+}
+
+a {
+  color: var(--primary-light);
+}
+
+.btn {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-primary {
+  background: var(--secondary-teal);
+  color: var(--text-light);
+  box-shadow: var(--shadow-soft);
+}
+
+.btn-primary:hover {
+  background: var(--deep-blue);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--secondary-teal);
+  color: var(--secondary-teal);
+}
+
+.card {
+  background: var(--bg-card);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-soft);
+}
+
